@@ -35,7 +35,7 @@ This is a full-stack web application that leverages a machine learning model to 
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/football-prediction-app.git
+    git clone https://github.com/NAJID-MOHAMED/football_predection.git
     cd football-prediction-app
     ```
 
